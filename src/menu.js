@@ -10,8 +10,21 @@ export default function menu(){
 
     const divcontent = document.querySelector("div#content");
 
+    const menuCard = document.createElement("div");
+    menuCard.classList.add("menu-card");
+
+    const itemName = document.createElement("h3");
+    itemName.textContent = "Honey Tea";
+
+    const itemPrice = document.createElement("p");
+    itemPrice.textContent = "$2";
+
+    menuCard.appendChild(itemName);
+    menuCard.appendChild(itemPrice);
+
     menudiv.appendChild(header1);
     menudiv.appendChild(header2);
+    menudiv.appendChild(menuCard);
 
     divcontent.appendChild(menudiv);
 }
